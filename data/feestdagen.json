@@ -1,0 +1,412 @@
+{
+ "2026": {
+  "werkdagen": 255,
+  "feestdagen": [
+   {
+    "naam": "Nieuwjaarsdag",
+    "datum": "2026-01-01"
+   },
+   {
+    "naam": "1e Paasdag",
+    "datum": "2026-04-05"
+   },
+   {
+    "naam": "2e Paasdag",
+    "datum": "2026-04-06"
+   },
+   {
+    "naam": "Koningsdag",
+    "datum": "2026-04-27"
+   },
+   {
+    "naam": "Hemelvaartsdag",
+    "datum": "2026-05-14"
+   },
+   {
+    "naam": "1e Pinksterdag",
+    "datum": "2026-05-24"
+   },
+   {
+    "naam": "2e Pinksterdag",
+    "datum": "2026-05-25"
+   },
+   {
+    "naam": "1e Kerstdag",
+    "datum": "2026-12-25"
+   },
+   {
+    "naam": "2e Kerstdag",
+    "datum": "2026-12-26"
+   }
+  ]
+ },
+ "2027": {
+  "werkdagen": 256,
+  "feestdagen": [
+   {
+    "naam": "Nieuwjaarsdag",
+    "datum": "2027-01-01"
+   },
+   {
+    "naam": "1e Paasdag",
+    "datum": "2027-03-28"
+   },
+   {
+    "naam": "2e Paasdag",
+    "datum": "2027-03-29"
+   },
+   {
+    "naam": "Koningsdag",
+    "datum": "2027-04-27"
+   },
+   {
+    "naam": "Hemelvaartsdag",
+    "datum": "2027-05-06"
+   },
+   {
+    "naam": "1e Pinksterdag",
+    "datum": "2027-05-16"
+   },
+   {
+    "naam": "2e Pinksterdag",
+    "datum": "2027-05-17"
+   },
+   {
+    "naam": "1e Kerstdag",
+    "datum": "2027-12-25"
+   },
+   {
+    "naam": "2e Kerstdag",
+    "datum": "2027-12-26"
+   }
+  ]
+ },
+ "2028": {
+  "werkdagen": 254,
+  "feestdagen": [
+   {
+    "naam": "Nieuwjaarsdag",
+    "datum": "2028-01-01"
+   },
+   {
+    "naam": "1e Paasdag",
+    "datum": "2028-04-16"
+   },
+   {
+    "naam": "2e Paasdag",
+    "datum": "2028-04-17"
+   },
+   {
+    "naam": "Koningsdag",
+    "datum": "2028-04-27"
+   },
+   {
+    "naam": "Hemelvaartsdag",
+    "datum": "2028-05-25"
+   },
+   {
+    "naam": "1e Pinksterdag",
+    "datum": "2028-06-04"
+   },
+   {
+    "naam": "2e Pinksterdag",
+    "datum": "2028-06-05"
+   },
+   {
+    "naam": "1e Kerstdag",
+    "datum": "2028-12-25"
+   },
+   {
+    "naam": "2e Kerstdag",
+    "datum": "2028-12-26"
+   }
+  ]
+ },
+ "2029": {
+  "werkdagen": 254,
+  "feestdagen": [
+   {
+    "naam": "Nieuwjaarsdag",
+    "datum": "2029-01-01"
+   },
+   {
+    "naam": "1e Paasdag",
+    "datum": "2029-04-01"
+   },
+   {
+    "naam": "2e Paasdag",
+    "datum": "2029-04-02"
+   },
+   {
+    "naam": "Koningsdag",
+    "datum": "2029-04-27"
+   },
+   {
+    "naam": "Hemelvaartsdag",
+    "datum": "2029-05-10"
+   },
+   {
+    "naam": "1e Pinksterdag",
+    "datum": "2029-05-20"
+   },
+   {
+    "naam": "2e Pinksterdag",
+    "datum": "2029-05-21"
+   },
+   {
+    "naam": "1e Kerstdag",
+    "datum": "2029-12-25"
+   },
+   {
+    "naam": "2e Kerstdag",
+    "datum": "2029-12-26"
+   }
+  ]
+ },
+ "2030": {
+  "werkdagen": 255,
+  "feestdagen": [
+   {
+    "naam": "Nieuwjaarsdag",
+    "datum": "2030-01-01"
+   },
+   {
+    "naam": "1e Paasdag",
+    "datum": "2030-04-21"
+   },
+   {
+    "naam": "2e Paasdag",
+    "datum": "2030-04-22"
+   },
+   {
+    "naam": "Koningsdag",
+    "datum": "2030-04-27"
+   },
+   {
+    "naam": "Hemelvaartsdag",
+    "datum": "2030-05-30"
+   },
+   {
+    "naam": "1e Pinksterdag",
+    "datum": "2030-06-09"
+   },
+   {
+    "naam": "2e Pinksterdag",
+    "datum": "2030-06-10"
+   },
+   {
+    "naam": "1e Kerstdag",
+    "datum": "2030-12-25"
+   },
+   {
+    "naam": "2e Kerstdag",
+    "datum": "2030-12-26"
+   }
+  ]
+ },
+ "2031": {
+  "werkdagen": 255,
+  "feestdagen": [
+   {
+    "naam": "Nieuwjaarsdag",
+    "datum": "2031-01-01"
+   },
+   {
+    "naam": "1e Paasdag",
+    "datum": "2031-04-13"
+   },
+   {
+    "naam": "2e Paasdag",
+    "datum": "2031-04-14"
+   },
+   {
+    "naam": "Koningsdag",
+    "datum": "2031-04-26"
+   },
+   {
+    "naam": "Hemelvaartsdag",
+    "datum": "2031-05-22"
+   },
+   {
+    "naam": "1e Pinksterdag",
+    "datum": "2031-06-01"
+   },
+   {
+    "naam": "2e Pinksterdag",
+    "datum": "2031-06-02"
+   },
+   {
+    "naam": "1e Kerstdag",
+    "datum": "2031-12-25"
+   },
+   {
+    "naam": "2e Kerstdag",
+    "datum": "2031-12-26"
+   }
+  ]
+ },
+ "2032": {
+  "werkdagen": 257,
+  "feestdagen": [
+   {
+    "naam": "Nieuwjaarsdag",
+    "datum": "2032-01-01"
+   },
+   {
+    "naam": "1e Paasdag",
+    "datum": "2032-03-28"
+   },
+   {
+    "naam": "2e Paasdag",
+    "datum": "2032-03-29"
+   },
+   {
+    "naam": "Koningsdag",
+    "datum": "2032-04-27"
+   },
+   {
+    "naam": "Hemelvaartsdag",
+    "datum": "2032-05-06"
+   },
+   {
+    "naam": "1e Pinksterdag",
+    "datum": "2032-05-16"
+   },
+   {
+    "naam": "2e Pinksterdag",
+    "datum": "2032-05-17"
+   },
+   {
+    "naam": "1e Kerstdag",
+    "datum": "2032-12-25"
+   },
+   {
+    "naam": "2e Kerstdag",
+    "datum": "2032-12-26"
+   }
+  ]
+ },
+ "2033": {
+  "werkdagen": 255,
+  "feestdagen": [
+   {
+    "naam": "Nieuwjaarsdag",
+    "datum": "2033-01-01"
+   },
+   {
+    "naam": "1e Paasdag",
+    "datum": "2033-04-17"
+   },
+   {
+    "naam": "2e Paasdag",
+    "datum": "2033-04-18"
+   },
+   {
+    "naam": "Koningsdag",
+    "datum": "2033-04-27"
+   },
+   {
+    "naam": "Hemelvaartsdag",
+    "datum": "2033-05-26"
+   },
+   {
+    "naam": "1e Pinksterdag",
+    "datum": "2033-06-05"
+   },
+   {
+    "naam": "2e Pinksterdag",
+    "datum": "2033-06-06"
+   },
+   {
+    "naam": "1e Kerstdag",
+    "datum": "2033-12-25"
+   },
+   {
+    "naam": "2e Kerstdag",
+    "datum": "2033-12-26"
+   }
+  ]
+ },
+ "2034": {
+  "werkdagen": 254,
+  "feestdagen": [
+   {
+    "naam": "Nieuwjaarsdag",
+    "datum": "2034-01-01"
+   },
+   {
+    "naam": "1e Paasdag",
+    "datum": "2034-04-09"
+   },
+   {
+    "naam": "2e Paasdag",
+    "datum": "2034-04-10"
+   },
+   {
+    "naam": "Koningsdag",
+    "datum": "2034-04-27"
+   },
+   {
+    "naam": "Hemelvaartsdag",
+    "datum": "2034-05-18"
+   },
+   {
+    "naam": "1e Pinksterdag",
+    "datum": "2034-05-28"
+   },
+   {
+    "naam": "2e Pinksterdag",
+    "datum": "2034-05-29"
+   },
+   {
+    "naam": "1e Kerstdag",
+    "datum": "2034-12-25"
+   },
+   {
+    "naam": "2e Kerstdag",
+    "datum": "2034-12-26"
+   }
+  ]
+ },
+ "2035": {
+  "werkdagen": 254,
+  "feestdagen": [
+   {
+    "naam": "Nieuwjaarsdag",
+    "datum": "2035-01-01"
+   },
+   {
+    "naam": "1e Paasdag",
+    "datum": "2035-03-25"
+   },
+   {
+    "naam": "2e Paasdag",
+    "datum": "2035-03-26"
+   },
+   {
+    "naam": "Koningsdag",
+    "datum": "2035-04-27"
+   },
+   {
+    "naam": "Hemelvaartsdag",
+    "datum": "2035-05-03"
+   },
+   {
+    "naam": "1e Pinksterdag",
+    "datum": "2035-05-13"
+   },
+   {
+    "naam": "2e Pinksterdag",
+    "datum": "2035-05-14"
+   },
+   {
+    "naam": "1e Kerstdag",
+    "datum": "2035-12-25"
+   },
+   {
+    "naam": "2e Kerstdag",
+    "datum": "2035-12-26"
+   }
+  ]
+ }
+}
