@@ -27,4 +27,6 @@ Liever een pagina? Per jaar met een overzicht per maand en wat het voor je uurta
 [nl-schoolvakanties](https://github.com/clardale/nl-schoolvakanties) en
 [nl-handelsrente](https://github.com/clardale/nl-handelsrente).
 
+Als dataset (csv, met de schoolvakanties erbij): [Hugging Face](https://huggingface.co/datasets/clardale/nl-feestdagen-schoolvakanties) en [Kaggle](https://www.kaggle.com/datasets/clardale/nl-feestdagen-schoolvakanties) (CC0).
+
 Licentie: MIT.
